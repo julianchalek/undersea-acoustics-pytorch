@@ -1,0 +1,20 @@
+name: undersea-torch
+channels:
+  - conda-forge
+dependencies:
+  # conda supplies only the interpreter. Everything else comes from pip, because
+  # conda-forge C++ packages (numpy, scipy) clash with the pip PyTorch wheel over
+  # libstdc++ on older systems such as Ubuntu 20.04.
+  - python=3.12
+  - pip
+  - pip:
+      # CPU-only PyTorch wheel: much smaller than the default CUDA build
+      - --extra-index-url https://download.pytorch.org/whl/cpu
+      - torch
+      - numpy
+      - scipy
+      - xarray
+      - netCDF4
+      - matplotlib
+      - jupyterlab
+      - ipykernel

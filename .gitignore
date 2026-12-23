@@ -1,0 +1,13 @@
+# Made when the notebook runs
+acoustic_cnn.pt
+test_results.nc
+
+# Jupyter and job files
+.ipynb_checkpoints/
+logs/
+
+# Private: exported Claude session (not part of the project)
+session-export-*.zip
+
+# IHME cluster launcher: contains internal paths and a Slurm account
+start_notebook.sh
